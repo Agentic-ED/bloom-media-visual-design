@@ -15,7 +15,7 @@ assistant's skills directory. Each skill's README gives install steps and depend
 
 | Skill | What it does |
 |---|---|
-| _None yet_ | |
+| _Test_ | |
 
 ## Agents
 
